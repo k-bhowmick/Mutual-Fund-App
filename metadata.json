@@ -1,0 +1,5 @@
+{
+  "name": "Mutual Fund NAV Tracker",
+  "description": "A web application to track mutual fund Net Asset Values (NAVs), set target values, and receive notifications when targets are met. It features a professional dashboard to monitor fund performance.",
+  "requestFramePermissions": []
+}
